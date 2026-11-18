@@ -1,0 +1,13 @@
+<html>
+<body>
+<!--StartFragment--><h1><span>Features &amp; Roadmap</span></h1><p><span>This page outlines the features, improvements, and planned development direction of PSP5 REMAKE.</span></p><p><span>It serves as the central reference for tracking the project's development progress and upcoming functionality.</span></p><h2><span>Development Roadmap</span></h2><h3><span>Phase 0 — System Controls</span></h3><ol start="1"><li><p><span>Brightness Control</span></p></li><li><p><span>Sound Volume Control</span></p></li></ol><h3><span>Phase 1 — System Information</span></h3><ol start="3"><li><p><span>Console Information</span></p></li><li><p><span>Information</span></p></li></ol><h3><span>Phase 2 — Storage Management</span></h3><ol start="5"><li><p><span>Console Storage</span></p></li><li><p><span>Games and Apps</span></p></li><li><p><span>Manage Saved Data</span></p></li></ol><h3><span>Phase 3 — File Manager</span></h3><ol start="8"><li><p><span>File Manager</span></p></li><li><p><span>File Conflict Handling</span></p></li><li><p><span>Text Editor</span></p></li></ol><h3><span>Phase 4 — Plugin Management</span></h3><ol start="11"><li><p><span>Manage Plugins</span></p></li><li><p><span>Install New Plugin</span></p></li></ol><h3><span>Phase 5 — Games</span></h3><ol start="13"><li><p><span>Games — Options (START)</span></p></li></ol><h3><span>Phase 6 — Library and Media</span></h3><ol start="14"><li><p><span>Library</span></p></li><li><p><span>Library — Folders</span></p></li><li><p><span>Media</span></p></li></ol><h2><span>Feature Status</span></h2>
+Status | Meaning
+-- | --
+Planned | Approved for future development
+In Progress | Currently being implemented
+Testing | Under verification
+Completed | Implementation and verification are complete
+
+<h2><span>Development Principles</span></h2><ul><li><p><span>Preserve the identity and functionality of the PSP.</span></p></li><li><p><span>Maintain a consistent visual and user experience.</span></p></li><li><p><span>Prioritize stability, performance, and usability.</span></p></li><li><p><span>Maintain compatibility across supported PSP models.</span></p></li><li><p><span>Test hardware-dependent functionality on real PSP devices.</span></p></li><li><p><span>Keep the codebase maintainable and avoid unrelated changes.</span></p></li><li><p><span>Document significant changes and development decisions.</span></p></li></ul><!--EndFragment-->
+</body>
+</html>
